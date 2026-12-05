@@ -1,17 +1,51 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Sabahat Ahmed | Eco-FinTech & Digital Creator</title>
+  <title>Sabahat Ahmed | Eco-FinTech &amp; Digital Creator</title>
 
-  <meta name="description" content="Sabahat Ahmed — Eco-FinTech & Digital Creator exploring economic evolution, environmental responsibility, labor market dynamics, human capital development, and digital storytelling." />
+  <meta name="description" content="Sabahat Ahmed — Eco-FinTech &amp; Digital Creator exploring economic evolution, environmental responsibility, labor market dynamics, human capital development, and digital storytelling." />
 
   <meta name="author" content="Sabahat Ahmed" />
 
   <link rel="stylesheet" href="style.css" />
+
+  <style>
+    .wb-top-nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-left: auto;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    .wb-top-nav-links a {
+      color: #06315b;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .wb-top-nav-links a:hover,
+    .wb-top-nav-links a.active {
+      color: #0876b9;
+      border-bottom-color: #0876b9;
+    }
+
+    @media (max-width: 850px) {
+      .wb-top-nav-links {
+        display: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -26,7 +60,16 @@
         SA
       </a>
 
-      <!-- Main Navigation -->
+      <!-- Top Bar Navigation Options (World Bank Font Style) -->
+      <div class="wb-top-nav-links" aria-label="Top navigation links">
+        <a href="index.html" class="active">Home</a>
+        <a href="fun-with-yashal.html">Fun With Yashal</a>
+        <a href="publications.html">Economics &amp; Publications</a>
+        <a href="news.html">Daily Economic Briefs</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+
+      <!-- Main Navigation (Used by Mobile 3-Line Menu) -->
       <nav class="main-nav" id="mainNav">
 
         <a href="index.html" class="active">Home</a>
@@ -490,5 +533,4 @@
   </script>
 
 </body>
-  </html>
-  
+</html>
