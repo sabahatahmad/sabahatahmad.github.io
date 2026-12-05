@@ -8,49 +8,6 @@
   <meta name="keywords" content="Fun With Yashal, FWY, funwithyashal2, funwithyashal, 3D Animated Cartoons, Economics for Kids, Finance Cartoons, Nursery Poems, Sabahat Ahmed" />
   <link rel="stylesheet" href="style.css" />
   <style>
-    .social-pills-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      margin: 0.95rem 0 1.15rem;
-    }
-
-    .social-pill-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.52rem 0.95rem;
-      border-radius: 999px;
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 700;
-      border: 1.5px solid transparent;
-      transition: transform 0.15s ease, box-shadow 0.2s ease;
-    }
-
-    .social-pill-btn:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(0, 34, 68, 0.15);
-    }
-
-    .pill-yt {
-      background: #fee2e2;
-      color: #b91c1c;
-      border-color: #fca5a5;
-    }
-
-    .pill-ig {
-      background: #fce7f3;
-      color: #be185d;
-      border-color: #f9a8d4;
-    }
-
-    .pill-fb {
-      background: #dbeafe;
-      color: #1d4ed8;
-      border-color: #93c5fd;
-    }
-
     .social-links-row {
       display: flex;
       flex-direction: column;
@@ -98,7 +55,6 @@
       font-size: 0.84rem;
     }
 
-    /* Future Media Sections (Playable YouTube & Picture Gallery) */
     .fwy-media-section {
       margin-top: 2.25rem;
     }
@@ -250,12 +206,12 @@
 
     <div class="nav-container">
 
-      <!-- Website Brand -->
-      <a href="index.html" class="site-brand" aria-label="Sabahat Ahmed Home">
-        SA
+      <!-- Tab Name on White Header -->
+      <a href="fun-with-yashal.html" class="site-brand" aria-label="Fun With Yashal">
+        Fun With Yashal
       </a>
 
-      <!-- Search and 3-Line Menu (Always Visible on Every Page) -->
+      <!-- Search and Hover/Menu Controls -->
       <div class="nav-tools">
 
         <!-- Search Icon -->
@@ -273,30 +229,31 @@
 
         </button>
 
-        <!-- Three-Line Menu -->
-        <button
-          class="nav-icon menu-toggle"
-          id="menuToggle"
-          aria-label="Open navigation menu"
-          aria-expanded="false"
-          type="button">
+        <!-- Hover-Driven Three-Line Menu -->
+        <div class="menu-wrap" id="menuWrap">
+          <button
+            class="nav-icon menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            type="button">
 
-          <span></span>
-          <span></span>
-          <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
 
-        </button>
+          </button>
+
+          <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="fun-with-yashal.html" class="active">Fun With Yashal</a>
+            <a href="publications.html">Economics &amp; Publications</a>
+            <a href="news.html">Daily Economic Briefs</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+        </div>
 
       </div>
-
-      <!-- Dropdown Navigation Menu -->
-      <nav class="main-nav" id="mainNav">
-        <a href="index.html">Home</a>
-        <a href="fun-with-yashal.html" class="active">Fun With Yashal</a>
-        <a href="publications.html">Economics &amp; Publications</a>
-        <a href="news.html">Daily Economic Briefs</a>
-        <a href="contact.html">Contact Us</a>
-      </nav>
 
     </div>
 
@@ -321,9 +278,8 @@
 
   </header>
 
-  <!-- Brand Header -->
+  <!-- Compact Sub-Header -->
   <section class="hero-header">
-    <h1>Fun With Yashal</h1>
     <div class="hero-sub-stack">
       <span class="sub-line-1">3D Animated Stories &amp; Creative Art</span>
       <span class="sub-line-2">Economics, Finance, Education &amp; Family Adventures</span>
@@ -333,28 +289,14 @@
   <!-- Main Content -->
   <main class="container">
 
-    <!-- About the Channel & All Social Links Immediately Visible -->
+    <!-- About the Channel & Social Links -->
     <article class="featured-segment-box">
       <span class="pill-tag gold">Digital Creation Studio • @funwithyashal2</span>
       <h3>About Fun With Yashal</h3>
 
-      <!-- Quick Top Social Pill Buttons (All 3 Visible Immediately on Mobile & Desktop) -->
-      <div class="social-pills-bar">
-        <a href="https://m.youtube.com/@funwithyashal2" target="_blank" rel="noopener" class="social-pill-btn pill-yt">
-          ▶ YouTube
-        </a>
-        <a href="https://instagram.com/funwithyashal" target="_blank" rel="noopener" class="social-pill-btn pill-ig">
-          ◎ Instagram
-        </a>
-        <a href="https://facebook.com/funwithyashal" target="_blank" rel="noopener" class="social-pill-btn pill-fb">
-          f Facebook
-        </a>
-      </div>
-
       <p>Welcome to <strong>Fun With Yashal</strong>! Enjoy fun animated stories and creative art about economics, finance, education, nursery poems, and playful family adventures created by <strong>Sabahat Ahmed</strong>.</p>
 
       <div class="social-links-row">
-        <!-- YouTube Link (Unchanged) -->
         <a href="https://m.youtube.com/@funwithyashal2" target="_blank" rel="noopener" class="social-item">
           <span class="social-icon icon-yt" aria-hidden="true">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
@@ -364,7 +306,6 @@
           </div>
         </a>
 
-        <!-- Instagram Link (Unchanged) -->
         <a href="https://instagram.com/funwithyashal" target="_blank" rel="noopener" class="social-item">
           <span class="social-icon icon-ig" aria-hidden="true">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
@@ -374,7 +315,6 @@
           </div>
         </a>
 
-        <!-- Facebook Link (Unchanged) -->
         <a href="https://facebook.com/funwithyashal" target="_blank" rel="noopener" class="social-item">
           <span class="social-icon icon-fb" aria-hidden="true">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
@@ -386,9 +326,7 @@
       </div>
     </article>
 
-    <!-- Episode Directory & Categories With Direct Channel Links (Unchanged) -->
     <div class="boxes-grid">
-      <!-- Category 1: Economics & Finance Cartoons -->
       <article class="segment-box">
         <div>
           <span class="pill-tag">Economics &amp; Finance</span>
@@ -398,7 +336,6 @@
         <a href="https://m.youtube.com/@funwithyashal2" target="_blank" rel="noopener" class="clean-link">Watch Videos on YouTube (@funwithyashal2) →</a>
       </article>
 
-      <!-- Category 2: Educational & Moral Stories -->
       <article class="segment-box">
         <div>
           <span class="pill-tag gold">Stories &amp; Adventures</span>
@@ -408,7 +345,6 @@
         <a href="https://m.youtube.com/@funwithyashal2" target="_blank" rel="noopener" class="clean-link">Explore Full Channel on YouTube →</a>
       </article>
 
-      <!-- Category 3: Nursery Poems & Shorts -->
       <article class="segment-box">
         <div>
           <span class="pill-tag">Nursery Poems &amp; Shorts</span>
@@ -419,7 +355,6 @@
       </article>
     </div>
 
-    <!-- FUTURE DIRECTLY PLAYABLE YOUTUBE VIDEOS SECTION -->
     <section class="fwy-media-section" aria-label="Featured 3D Animated Videos">
       <h2 class="fwy-section-heading">Featured Episodes (Direct Player Ready)</h2>
       <p class="fwy-section-sub">
@@ -463,7 +398,6 @@
       </div>
     </section>
 
-    <!-- FUTURE PICTURES & CHARACTER ART GALLERY SECTION -->
     <section class="fwy-media-section" aria-label="Character Art and Pictures Gallery">
       <h2 class="fwy-section-heading">Character Art &amp; Scene Gallery</h2>
       <p class="fwy-section-sub">
@@ -503,12 +437,28 @@
 
   <!-- NAVIGATION AND SEARCH JAVASCRIPT -->
   <script>
+    const menuWrap = document.getElementById("menuWrap");
     const menuToggle = document.getElementById("menuToggle");
     const mainNav = document.getElementById("mainNav");
     const searchToggle = document.getElementById("searchToggle");
     const searchPanel = document.getElementById("searchPanel");
 
-    menuToggle.addEventListener("click", function () {
+    function closeMenu() {
+      mainNav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation menu");
+    }
+
+    menuWrap.addEventListener("mouseenter", function () {
+      menuToggle.setAttribute("aria-expanded", "true");
+    });
+
+    menuWrap.addEventListener("mouseleave", function () {
+      closeMenu();
+    });
+
+    menuToggle.addEventListener("click", function (event) {
+      event.stopPropagation();
       const isOpen = mainNav.classList.toggle("open");
       menuToggle.setAttribute("aria-expanded", isOpen);
       menuToggle.setAttribute(
@@ -528,18 +478,21 @@
 
     mainNav.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
-        mainNav.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation menu");
+        closeMenu();
       });
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!menuWrap.contains(event.target)) {
+        closeMenu();
+      }
     });
 
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape") {
         searchPanel.hidden = true;
         searchToggle.setAttribute("aria-expanded", "false");
-        mainNav.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
+        closeMenu();
       }
     });
   </script>
