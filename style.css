@@ -3,7 +3,7 @@
   --sky-mid: #f4f9ff;
   --sky-border: #d5e6fb;
   --blue-title: #2b4c9b;
-  --blue-accent: #2563eb;
+  --blue-accent: #4b5563;
   --heading-gray: #374151;
   --slate-body: #4b5563;
   --gold-accent: #d97706;
@@ -65,7 +65,7 @@ nav a.active {
 }
 
 .hero-header h1 {
-  font-size: clamp(1.75rem, 5.2vw, 2.65rem);
+  font-size: clamp(1.45rem, 4.2vw, 2.1rem);
   font-weight: 800;
   color: var(--blue-title);
   letter-spacing: -0.025em;
