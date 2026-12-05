@@ -11,44 +11,20 @@
   <meta name="author" content="Sabahat Ahmed" />
 
   <link rel="stylesheet" href="style.css" />
-
-  <style>
-    .wb-top-nav-links {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 18px;
-      margin-left: auto;
-      font-family: "Helvetica Neue", Arial, sans-serif;
-    }
-
-    .wb-top-nav-links a {
-      color: #06315b;
-      text-decoration: none;
-      font-size: 13.5px;
-      font-weight: 600;
-      letter-spacing: 0.01em;
-      padding: 6px 0;
-      border-bottom: 2px solid transparent;
-      white-space: nowrap;
-      transition: color 0.2s ease, border-color 0.2s ease;
-    }
-
-    .wb-top-nav-links a:hover,
-    .wb-top-nav-links a.active {
-      color: #0876b9;
-      border-bottom-color: #0876b9;
-    }
-
-    @media (max-width: 850px) {
-      .wb-top-nav-links {
-        display: none;
-      }
-    }
-  </style>
 </head>
 
 <body>
+
+  <!-- WORLD BANK-INSPIRED HORIZONTAL TOP UTILITY BAR -->
+  <div class="wb-utility-bar" aria-label="Quick page navigation">
+    <div class="wb-utility-inner">
+      <a href="index.html" class="active">Home</a>
+      <a href="fun-with-yashal.html">Fun With Yashal</a>
+      <a href="publications.html">Economics &amp; Publications</a>
+      <a href="news.html">Daily Economic Briefs</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+  </div>
 
   <!-- PROFESSIONAL WEBSITE NAVIGATION -->
   <header class="site-header">
@@ -60,36 +36,13 @@
         SA
       </a>
 
-      <!-- Top Bar Navigation Options (World Bank Font Style) -->
-      <div class="wb-top-nav-links" aria-label="Top navigation links">
+      <!-- Main Navigation -->
+      <nav class="main-nav" id="mainNav">
         <a href="index.html" class="active">Home</a>
         <a href="fun-with-yashal.html">Fun With Yashal</a>
         <a href="publications.html">Economics &amp; Publications</a>
         <a href="news.html">Daily Economic Briefs</a>
         <a href="contact.html">Contact Us</a>
-      </div>
-
-      <!-- Main Navigation (Used by Mobile 3-Line Menu) -->
-      <nav class="main-nav" id="mainNav">
-
-        <a href="index.html" class="active">Home</a>
-
-        <a href="fun-with-yashal.html">
-          Fun With Yashal
-        </a>
-
-        <a href="publications.html">
-          Economics &amp; Publications
-        </a>
-
-        <a href="news.html">
-          Daily Economic Briefs
-        </a>
-
-        <a href="contact.html">
-          Contact Us
-        </a>
-
       </nav>
 
       <!-- Search and Hamburger Menu -->
@@ -455,81 +408,45 @@
 
   <!-- NAVIGATION AND SEARCH JAVASCRIPT -->
   <script>
-
-    // Get navigation elements
     const menuToggle = document.getElementById("menuToggle");
     const mainNav = document.getElementById("mainNav");
-
     const searchToggle = document.getElementById("searchToggle");
     const searchPanel = document.getElementById("searchPanel");
 
-
-    // MOBILE HAMBURGER MENU
     menuToggle.addEventListener("click", function () {
-
       const isOpen = mainNav.classList.toggle("open");
-
       menuToggle.setAttribute("aria-expanded", isOpen);
-
       menuToggle.setAttribute(
         "aria-label",
         isOpen ? "Close navigation menu" : "Open navigation menu"
       );
-
     });
 
-
-    // SEARCH BUTTON
     searchToggle.addEventListener("click", function () {
-
       const isOpen = searchPanel.hidden;
-
       searchPanel.hidden = !isOpen;
-
       searchToggle.setAttribute("aria-expanded", isOpen);
-
       if (isOpen) {
-
         searchPanel.querySelector("input").focus();
-
       }
-
     });
 
-
-    // CLOSE MOBILE MENU AFTER SELECTING A PAGE
     mainNav.querySelectorAll("a").forEach(function (link) {
-
       link.addEventListener("click", function () {
-
         mainNav.classList.remove("open");
-
         menuToggle.setAttribute("aria-expanded", "false");
-
         menuToggle.setAttribute("aria-label", "Open navigation menu");
-
       });
-
     });
 
-
-    // CLOSE SEARCH WHEN ESCAPE KEY IS PRESSED
     document.addEventListener("keydown", function (event) {
-
       if (event.key === "Escape") {
-
         searchPanel.hidden = true;
-
         searchToggle.setAttribute("aria-expanded", "false");
-
         mainNav.classList.remove("open");
-
         menuToggle.setAttribute("aria-expanded", "false");
-
       }
-
     });
-
   </script>
 
 </body>
