@@ -156,5 +156,375 @@
       <div class="stylus-pen" aria-hidden="true">
 
         <div class="stylus-cap"></div>
+        <div class="stylus-body"></div>
+        <div class="stylus-tip"></div>
 
-        
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MAIN WEBSITE CONTENT -->
+  <main class="container">
+
+    <!-- FEATURED SEGMENT -->
+    <article class="featured-segment-box">
+
+      <span class="pill-tag">
+        Modern Lens &amp; Sustainability
+      </span>
+
+      <h3>
+        Economic Evolution &amp; Environmental Responsibility
+      </h3>
+
+      <p>
+        Classical growth paradigms are evolving to recognize
+        ecological boundaries, resource stewardship, and climate
+        resilience as core economic imperatives rather than
+        externalities. Viewed through a modern lens, sustainable
+        economic progress requires aligning fiscal policy,
+        green finance, and institutional accountability with
+        our shared environmental responsibility to future generations.
+      </p>
+
+      <a href="publications.html" class="clean-link">
+        Explore Economic &amp; Environmental Research →
+      </a>
+
+    </article>
+
+
+    <!-- THREE CORE FOCUS SEGMENTS -->
+    <div class="boxes-grid">
+
+      <!-- LABOR MARKET DYNAMICS -->
+      <article class="segment-box">
+
+        <div>
+
+          <span class="pill-tag">
+            Structural Focus • Labor &amp; Human Capital
+          </span>
+
+          <h3>Labor Market Dynamics</h3>
+
+          <p>
+            Modern labor markets are rapidly reshaping in response
+            to demographic transitions, shifting sectoral demand,
+            and macroeconomic policy. Analyzing employment
+            participation, wage resilience, and workforce
+            adaptability reveals how economies maintain stability
+            amid structural change.
+          </p>
+
+        </div>
+
+        <a href="news.html" class="clean-link">
+          Read Labor &amp; Market Briefs →
+        </a>
+
+      </article>
+
+
+      <!-- HUMAN CAPITAL DEVELOPMENT -->
+      <article class="segment-box">
+
+        <div>
+
+          <span class="pill-tag">
+            Economic Lens • Sustainable Growth &amp; Policy
+          </span>
+
+          <h3>Human Capital Development</h3>
+
+          <p>
+            Skilled, healthy, and financially literate individuals
+            form the true backbone of productive economic activity.
+            Investing in education, cognitive capability, and early
+            economic awareness strengthens long-term productivity
+            and empowers communities to participate meaningfully
+            in growth.
+          </p>
+
+        </div>
+
+        <a href="publications.html" class="clean-link">
+          View Research &amp; Insights →
+        </a>
+
+      </article>
+
+
+      <!-- DIGITAL CREATION -->
+      <article class="segment-box">
+
+        <div>
+
+          <span class="pill-tag gold">
+            Digital Media • AI &amp; 3D Financial Storytelling
+          </span>
+
+          <h3>Digital Creation</h3>
+
+          <p>
+            Advances in artificial intelligence and 3D animation
+            are transforming how complex economic concepts are
+            communicated across generations, turning foundational
+            financial literacy into engaging visual experiences.
+          </p>
+
+        </div>
+
+        <div class="fwy-action-area">
+
+          <a href="fun-with-yashal.html" class="btn-fwy">
+            Fun With Yashal (FWY)
+          </a>
+
+          <span class="fwy-caption">
+            An educational 3D animated studio blending foundational
+            economics, financial habits, moral stories, and nursery
+            poems for young learners.
+          </span>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+  <!-- DAILY ECONOMIC UPDATES -->
+  <section class="updates-band">
+
+    <div class="updates-inner">
+
+      <div class="updates-top">
+
+        <div>
+
+          <h2>Daily Economic Updates</h2>
+
+          <p>
+            Concise daily commentary synthesizing macroeconomic
+            shifts, green finance policy, and labor trends.
+          </p>
+
+        </div>
+
+        <a href="news.html" class="btn-outline-blue">
+          View All Briefs →
+        </a>
+
+      </div>
+
+
+      <div class="boxes-grid">
+
+        <!-- ECONOMIC UPDATE 1 -->
+        <article class="segment-box">
+
+          <div>
+
+            <span class="update-date">
+              December 5, 2026 • Green Finance &amp; Policy
+            </span>
+
+            <h3>
+              Capital Allocation Toward Transition Infrastructure
+            </h3>
+
+            <p>
+              Institutional lenders are increasingly tying
+              sovereign and corporate financing terms to measurable
+              sustainability benchmarks, reshaping medium-term
+              capital flows.
+            </p>
+
+          </div>
+
+          <a href="news.html" class="clean-link">
+            Read Full Commentary →
+          </a>
+
+        </article>
+
+
+        <!-- ECONOMIC UPDATE 2 -->
+        <article class="segment-box">
+
+          <div>
+
+            <span class="update-date">
+              December 4, 2026 • Labor &amp; Productivity
+            </span>
+
+            <h3>
+              Skill Adaptation in AI-Augmented Service Sectors
+            </h3>
+
+            <p>
+              Recent employment indicators suggest resilient
+              demand for analytical and digital-literacy roles,
+              underscoring the premium on continuous human
+              capital investment.
+            </p>
+
+          </div>
+
+          <a href="news.html" class="clean-link">
+            Read Full Commentary →
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- WEBSITE FOOTER -->
+  <footer>
+
+    <p>
+      © 2026 <strong>Sabahat Ahmed</strong>
+      • Eco-FinTech &amp; Digital Creator
+      |
+      <a href="fun-with-yashal.html">
+        Fun With Yashal (FWY)
+      </a>
+    </p>
+
+  </footer>
+
+
+  <!-- NAVIGATION AND SEARCH JAVASCRIPT -->
+  <script>
+    const menuWrap = document.getElementById("menuWrap");
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+    const searchToggle = document.getElementById("searchToggle");
+    const searchPanel = document.getElementById("searchPanel");
+
+    function closeMenu() {
+      mainNav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation menu");
+    }
+
+    menuWrap.addEventListener("mouseenter", function () {
+      menuToggle.setAttribute("aria-expanded", "true");
+    });
+
+    menuWrap.addEventListener("mouseleave", function () {
+      closeMenu();
+    });
+
+    menuToggle.addEventListener("click", function (event) {
+      event.stopPropagation();
+      const isOpen = mainNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+      );
+    });
+
+    searchToggle.addEventListener("click", function () {
+      const isOpen = searchPanel.hidden;
+      searchPanel.hidden = !isOpen;
+      searchToggle.setAttribute("aria-expanded", isOpen);
+      if (isOpen) {
+        searchPanel.querySelector("input").focus();
+      }
+    });
+
+    mainNav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        closeMenu();
+      });
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!menuWrap.contains(event.target)) {
+        closeMenu();
+      }
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        searchPanel.hidden = true;
+        searchToggle.setAttribute("aria-expanded", "false");
+        closeMenu();
+      }
+    });
+  </script>
+
+  <!-- BOTPRESS WEBCHAT EMBED (COMPACT RIGHT-SIDE SIZING) -->
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+  <script>
+    (function () {
+      function styleCompactRightBox(root) {
+        if (!root || !root.querySelectorAll) return;
+        const candidates = root.querySelectorAll(
+          '[class*="webchat"], [class*="bpw"], [id*="webchat"], [id*="bpw"], iframe'
+        );
+        candidates.forEach(function (el) {
+          if (el === document.documentElement || el === document.body) return;
+          const style = window.getComputedStyle(el);
+          const isFixedOrOverlay =
+            style.position === "fixed" ||
+            style.position === "absolute" ||
+            el.tagName === "IFRAME";
+          const rect = el.getBoundingClientRect();
+          const isLargePanel = rect.width > 220 && rect.height > 220;
+
+          if (isFixedOrOverlay && isLargePanel) {
+            el.style.setProperty("left", "auto", "important");
+            el.style.setProperty("right", "12px", "important");
+            el.style.setProperty("top", "auto", "important");
+            el.style.setProperty("bottom", "76px", "important");
+            el.style.setProperty("width", "min(300px, calc(100vw - 24px))", "important");
+            el.style.setProperty("max-width", "300px", "important");
+            el.style.setProperty("height", "min(360px, 55vh)", "important");
+            el.style.setProperty("max-height", "55vh", "important");
+            el.style.setProperty("border-radius", "14px", "important");
+            el.style.setProperty("color", "#64748b", "important");
+            el.style.setProperty("font-size", "12px", "important");
+          }
+        });
+      }
+
+      const observer = new MutationObserver(function () {
+        styleCompactRightBox(document.body);
+      });
+      observer.observe(document.body, { childList: true, subtree: true });
+
+      fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/f66b4892-8c14-4fd9-920b-b446f4ed5db5/config")
+        .then((res) => res.json())
+        .then(({ webchat }) =>
+          VdkEdgeWebchat.mount({
+            ...webchat,
+            mode: "bubble",
+            baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+            botId: "f66b4892-8c14-4fd9-920b-b446f4ed5db5"
+          })
+        )
+        .then(function () {
+          setTimeout(function () {
+            styleCompactRightBox(document.body);
+          }, 300);
+        });
+    })();
+  </script>
+
+</body>
+</html>
