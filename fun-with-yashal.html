@@ -435,7 +435,25 @@
     <p>© 2026 <strong>Sabahat Ahmed</strong> • Eco-FinTech &amp; Digital Creator | <a href="index.html">Back to Home</a></p>
   </footer>
 
-  <!-- NAVIGATION AND SEARCH JAVASCRIPT -->
+  <!-- FLOATING ROBOTIC CHAT BOT -->
+  <button type="button" class="sa-bot-fab" id="saBotToggle" aria-expanded="false" aria-controls="saBotWindow">
+    <span>🤖</span>
+    <span>Chat Assistant</span>
+  </button>
+
+  <div class="sa-bot-window" id="saBotWindow" hidden role="dialog" aria-label="Assistant Chat">
+    <div class="sa-bot-header">
+      <span>Assistant Bot</span>
+      <button type="button" class="sa-bot-close" id="saBotClose" aria-label="Close chat">&times;</button>
+    </div>
+    <div class="sa-bot-messages" id="saBotMessages"></div>
+    <form class="sa-bot-form" id="saBotForm">
+      <input type="text" class="sa-bot-input" id="saBotInput" placeholder="Type your reply..." autocomplete="off" required />
+      <button type="submit" class="sa-bot-send" id="saBotSend">Send</button>
+    </form>
+  </div>
+
+  <!-- NAVIGATION, SEARCH & CHAT BOT JAVASCRIPT -->
   <script>
     const menuWrap = document.getElementById("menuWrap");
     const menuToggle = document.getElementById("menuToggle");
@@ -495,7 +513,70 @@
         closeMenu();
       }
     });
-  </script>
 
-</body>
-</html>
+    (function () {
+      const WEB3FORMS_ACCESS_KEY = "Dfc08c70-a718-46d4-a8ca-e2cc6a33e093";
+
+      const toggleBtn = document.getElementById("saBotToggle");
+      const closeBtn = document.getElementById("saBotClose");
+      const chatWindow = document.getElementById("saBotWindow");
+      const messagesEl = document.getElementById("saBotMessages");
+      const formEl = document.getElementById("saBotForm");
+      const inputEl = document.getElementById("saBotInput");
+      const sendBtn = document.getElementById("saBotSend");
+
+      const steps = [
+        { key: "name", question: "Hello! What is your full name?" },
+        { key: "email", question: "Thanks! What is your contact email address?" },
+        { key: "topic", question: "What is your inquiry about (Economics/Publications, Fun With Yashal, or General/Business)?" },
+        { key: "message", question: "Please share your message or details, and I will send everything right over." }
+      ];
+
+      let currentStep = 0;
+      let started = false;
+      let sending = false;
+      const collected = {};
+
+      function appendMessage(text, sender) {
+        const div = document.createElement("div");
+        div.className = "sa-msg " + (sender === "bot" ? "sa-msg-bot" : "sa-msg-user");
+        div.textContent = text;
+        messagesEl.appendChild(div);
+        messagesEl.scrollTop = messagesEl.scrollHeight;
+      }
+
+      function startChat() {
+        messagesEl.innerHTML = "";
+        currentStep = 0;
+        Object.keys(collected).forEach((k) => delete collected[k]);
+        started = true;
+        inputEl.disabled = false;
+        sendBtn.disabled = false;
+        appendMessage(steps[0].question, "bot");
+      }
+
+      toggleBtn.addEventListener("click", function () {
+        const willOpen = chatWindow.hidden;
+        chatWindow.hidden = !willOpen;
+        toggleBtn.setAttribute("aria-expanded", String(willOpen));
+        if (willOpen) {
+          if (!started) {
+            startChat();
+          }
+          inputEl.focus();
+        }
+      });
+
+      closeBtn.addEventListener("click", function () {
+        chatWindow.hidden = true;
+        toggleBtn.setAttribute("aria-expanded", "false");
+      });
+
+      async function submitToEmail() {
+        sending = true;
+        inputEl.disabled = true;
+        sendBtn.disabled = true;
+        appendMessage("Sending your details to email...", "bot");
+
+        try {
+          const response = await fetch("https
