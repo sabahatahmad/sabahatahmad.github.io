@@ -55,3 +55,29 @@
     </form>
   </div>
 </header>
+
+<script>
+  const menuToggle = document.getElementById("menuToggle");
+  const mainNav = document.getElementById("mainNav");
+  const searchToggle = document.getElementById("searchToggle");
+  const searchPanel = document.getElementById("searchPanel");
+
+  menuToggle.addEventListener("click", () => {
+    const isOpen = mainNav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+  });
+
+  searchToggle.addEventListener("click", () => {
+    const isOpen = searchPanel.hidden;
+
+    searchPanel.hidden = !isOpen;
+    searchToggle.setAttribute("aria-expanded", isOpen);
+
+    if (isOpen) {
+      searchPanel.querySelector("input").focus();
+    }
+  });
+</script>
+</body>
+</html>
+
