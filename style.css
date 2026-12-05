@@ -4,8 +4,8 @@
   --sky-border: #d5e6fb;
   --blue-title: #2b4c9b;
   --blue-accent: #2563eb;
-  --slate-dark: #1e293b;
-  --slate-body: #475569;
+  --heading-gray: #374151;
+  --slate-body: #4b5563;
   --gold-accent: #d97706;
 }
 
@@ -18,7 +18,7 @@
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background: linear-gradient(180deg, #e8f3ff 0%, #f5faff 45%, #ffffff 100%);
-  color: var(--slate-dark);
+  color: var(--heading-gray);
   line-height: 1.65;
 }
 
@@ -53,24 +53,24 @@ nav a {
 
 nav a:hover,
 nav a.active {
-  color: var(--slate-dark);
+  color: var(--heading-gray);
   font-weight: 700;
 }
 
-/* Left-Aligned Name & Stacked Subtitle */
+/* Left-Aligned Name (Smaller Font) & Stacked Subtitle */
 .hero-header {
   max-width: 1040px;
   margin: 0 auto;
-  padding: 1.75rem 1.25rem 1.75rem;
+  padding: 1.5rem 1.25rem 1.5rem;
 }
 
 .hero-header h1 {
-  font-size: clamp(2.15rem, 7vw, 3.6rem);
+  font-size: clamp(1.75rem, 5.2vw, 2.65rem);
   font-weight: 800;
   color: var(--blue-title);
-  letter-spacing: -0.03em;
-  line-height: 1.08;
-  margin-bottom: 0.4rem;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
 }
 
 .hero-sub-stack span {
@@ -78,42 +78,92 @@ nav a.active {
 }
 
 .hero-sub-stack .sub-line-1 {
-  font-size: clamp(1.15rem, 4vw, 1.55rem);
+  font-size: clamp(1.05rem, 3.4vw, 1.35rem);
   font-weight: 700;
-  color: var(--slate-dark);
+  color: var(--heading-gray);
   line-height: 1.25;
 }
 
 .hero-sub-stack .sub-line-2 {
-  font-size: clamp(1rem, 3.5vw, 1.3rem);
+  font-size: clamp(0.95rem, 3vw, 1.15rem);
   font-weight: 600;
   color: var(--slate-body);
   line-height: 1.25;
 }
 
-/* E-Ink Paper Tablet Design (Inspired by Reference Tablet) */
+/* Complete E-Ink Tablet With Offset Back-Plate & Stylus Pen */
 .tablet-section {
-  max-width: 960px;
+  max-width: 980px;
   margin: 0 auto 3rem;
   padding: 0 1rem;
 }
 
-.tablet-bezel {
-  background: linear-gradient(145deg, #dcdad5 0%, #c8c5be 100%);
-  border-radius: 14px;
-  padding: 14px 14px 26px 14px;
-  border: 1.5px solid #b5b2aa;
-  box-shadow: 0 22px 48px rgba(30, 41, 59, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+.tablet-hardware-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding-top: 14px;
+  padding-right: 8px;
+}
+
+.tablet-stack {
   position: relative;
+  flex: 1;
+  max-width: 890px;
+}
+
+/* Back Side of Tablet Peeking Behind Top-Right */
+.tablet-back-plate {
+  position: absolute;
+  top: -14px;
+  right: -12px;
+  bottom: 14px;
+  left: 16px;
+  background: linear-gradient(145deg, #b8b3aa 0%, #9e9990 100%);
+  border-radius: 14px;
+  border: 1.5px solid #8c877e;
+  box-shadow: 0 16px 36px rgba(30, 41, 59, 0.14);
+  z-index: 1;
+}
+
+.tablet-back-plate::before,
+.tablet-back-plate::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #6e6a63;
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.4);
+}
+
+.tablet-back-plate::before {
+  top: 10px;
+}
+
+.tablet-back-plate::after {
+  bottom: 10px;
+}
+
+/* Front E-Ink Tablet */
+.tablet-bezel {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(145deg, #e5e3de 0%, #d2cfc8 100%);
+  border-radius: 14px;
+  padding: 13px 13px 24px 13px;
+  border: 1.5px solid #b5b2aa;
+  box-shadow: 0 18px 40px rgba(30, 41, 59, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.7);
 }
 
 .tablet-screen {
   background: linear-gradient(180deg, #f5f4f0 0%, #eeede8 100%);
   border: 1px solid #c2bfb8;
   border-radius: 4px;
-  padding: 1.75rem 1.65rem 2.1rem;
+  padding: 1.65rem 1.55rem 1.95rem;
   box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.06);
-  position: relative;
 }
 
 .eink-dot {
@@ -124,7 +174,7 @@ nav a.active {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 1.1rem;
+  margin-bottom: 1rem;
 }
 
 .eink-dot::after {
@@ -136,20 +186,20 @@ nav a.active {
 }
 
 .tablet-screen h2 {
-  font-size: clamp(1.35rem, 4.2vw, 1.8rem);
+  font-size: clamp(1.2rem, 3.8vw, 1.55rem);
   font-weight: 700;
-  color: #363634;
+  color: #374151;
   letter-spacing: -0.015em;
-  margin-bottom: 0.85rem;
-  padding-bottom: 0.6rem;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.55rem;
   border-bottom: 1.5px solid #52524f;
   line-height: 1.25;
 }
 
 .tablet-screen p {
-  font-size: 0.99rem;
+  font-size: 0.97rem;
   color: #424240;
-  line-height: 1.72;
+  line-height: 1.7;
 }
 
 .tablet-screen p strong {
@@ -157,7 +207,53 @@ nav a.active {
   font-weight: 700;
 }
 
-/* All Four Separate Segment Boxes Below Tablet (Unchanged) */
+/* Sleek Dark Stylus Pen on the Right Side */
+.stylus-pen {
+  width: 12px;
+  align-self: stretch;
+  margin: 12px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  filter: drop-shadow(0 8px 14px rgba(15, 23, 42, 0.22));
+}
+
+.stylus-cap {
+  width: 12px;
+  height: 14px;
+  background: linear-gradient(90deg, #3f3f46 0%, #18181b 65%, #27272a 100%);
+  border-radius: 4px 4px 1px 1px;
+  border-bottom: 1px solid #52525b;
+}
+
+.stylus-body {
+  width: 12px;
+  flex: 1;
+  background: linear-gradient(90deg, #4b5563 0%, #1f2937 45%, #111827 100%);
+}
+
+.stylus-tip {
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 22px solid #1f2937;
+  position: relative;
+}
+
+.stylus-tip::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: -1.5px;
+  width: 3px;
+  height: 5px;
+  background: #09090b;
+  border-radius: 0 0 2px 2px;
+}
+
+/* All Four Separate Segment Boxes Below Tablet (Dark Gray & ~2pt Smaller Headings) */
 .container {
   max-width: 1040px;
   margin: 0 auto;
@@ -174,8 +270,8 @@ nav a.active {
 }
 
 .featured-segment-box h3 {
-  font-size: 1.32rem;
-  color: var(--slate-dark);
+  font-size: 1.18rem;
+  color: var(--heading-gray);
   margin-bottom: 0.65rem;
   line-height: 1.3;
 }
@@ -222,8 +318,8 @@ nav a.active {
 }
 
 .segment-box h3 {
-  font-size: 1.2rem;
-  color: var(--slate-dark);
+  font-size: 1.08rem;
+  color: var(--heading-gray);
   margin-bottom: 0.6rem;
   line-height: 1.3;
 }
@@ -292,9 +388,9 @@ nav a.active {
 }
 
 .updates-top h2 {
-  font-size: 1.55rem;
+  font-size: 1.38rem;
   font-weight: 800;
-  color: var(--slate-dark);
+  color: var(--heading-gray);
 }
 
 .updates-top p {
@@ -327,7 +423,7 @@ nav a.active {
 footer {
   background: #dbeafe;
   border-top: 1px solid #bfdbfe;
-  color: var(--slate-dark);
+  color: var(--heading-gray);
   text-align: center;
   padding: 1.75rem 1.25rem;
   font-size: 0.85rem;
