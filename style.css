@@ -91,7 +91,7 @@ nav a.active {
   line-height: 1.25;
 }
 
-/* Wide-Screen Centered Tablet (1 Heading + 1 Paragraph Only) */
+/* E-Ink Paper Tablet Design (Inspired by Reference Tablet) */
 .tablet-section {
   max-width: 960px;
   margin: 0 auto 3rem;
@@ -99,34 +99,65 @@ nav a.active {
 }
 
 .tablet-bezel {
-  background: #334155;
-  border-radius: 22px;
-  padding: 8px;
-  border: 2px solid #cbd5e1;
-  box-shadow: 0 20px 45px rgba(37, 99, 235, 0.12);
+  background: linear-gradient(145deg, #dcdad5 0%, #c8c5be 100%);
+  border-radius: 14px;
+  padding: 14px 14px 26px 14px;
+  border: 1.5px solid #b5b2aa;
+  box-shadow: 0 22px 48px rgba(30, 41, 59, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  position: relative;
 }
 
 .tablet-screen {
-  background: linear-gradient(180deg, #eef6ff 0%, #ffffff 55%, #f8fbff 100%);
-  border-radius: 15px;
-  padding: 1.85rem 1.65rem;
+  background: linear-gradient(180deg, #f5f4f0 0%, #eeede8 100%);
+  border: 1px solid #c2bfb8;
+  border-radius: 4px;
+  padding: 1.75rem 1.65rem 2.1rem;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.06);
+  position: relative;
+}
+
+.eink-dot {
+  width: 11px;
+  height: 11px;
+  border: 1.5px solid #4a4a48;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.1rem;
+}
+
+.eink-dot::after {
+  content: "";
+  width: 3px;
+  height: 3px;
+  background: #4a4a48;
+  border-radius: 50%;
 }
 
 .tablet-screen h2 {
-  font-size: clamp(1.25rem, 4vw, 1.65rem);
-  font-weight: 800;
-  color: var(--blue-title);
-  margin-bottom: 0.75rem;
+  font-size: clamp(1.35rem, 4.2vw, 1.8rem);
+  font-weight: 700;
+  color: #363634;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1.5px solid #52524f;
   line-height: 1.25;
 }
 
 .tablet-screen p {
-  font-size: 0.98rem;
-  color: var(--slate-dark);
-  line-height: 1.7;
+  font-size: 0.99rem;
+  color: #424240;
+  line-height: 1.72;
 }
 
-/* All Four Separate Segment Boxes Below Tablet */
+.tablet-screen p strong {
+  color: #2b2b29;
+  font-weight: 700;
+}
+
+/* All Four Separate Segment Boxes Below Tablet (Unchanged) */
 .container {
   max-width: 1040px;
   margin: 0 auto;
@@ -307,4 +338,3 @@ footer a {
   font-weight: 700;
   text-decoration: none;
 }
-
