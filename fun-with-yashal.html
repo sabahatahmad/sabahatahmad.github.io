@@ -508,5 +508,64 @@
       )
   </script>
 
+    <!-- BOTPRESS WEBCHAT EMBED (COMPACT RIGHT-SIDE SIZING) -->
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+  <script>
+    (function () {
+      function styleCompactRightBox(root) {
+        if (!root || !root.querySelectorAll) return;
+        const candidates = root.querySelectorAll(
+          '[class*="webchat"], [class*="bpw"], [id*="webchat"], [id*="bpw"], iframe'
+        );
+        candidates.forEach(function (el) {
+          if (el === document.documentElement || el === document.body) return;
+          const style = window.getComputedStyle(el);
+          const isFixedOrOverlay =
+            style.position === "fixed" ||
+            style.position === "absolute" ||
+            el.tagName === "IFRAME";
+          const rect = el.getBoundingClientRect();
+          const isLargePanel = rect.width > 220 && rect.height > 220;
+
+          if (isFixedOrOverlay && isLargePanel) {
+            el.style.setProperty("left", "auto", "important");
+            el.style.setProperty("right", "12px", "important");
+            el.style.setProperty("top", "auto", "important");
+            el.style.setProperty("bottom", "76px", "important");
+            el.style.setProperty("width", "min(300px, calc(100vw - 24px))", "important");
+            el.style.setProperty("max-width", "300px", "important");
+            el.style.setProperty("height", "min(360px, 55vh)", "important");
+            el.style.setProperty("max-height", "55vh", "important");
+            el.style.setProperty("border-radius", "14px", "important");
+            el.style.setProperty("color", "#64748b", "important");
+            el.style.setProperty("font-size", "12px", "important");
+          }
+        });
+      }
+
+      const observer = new MutationObserver(function () {
+        styleCompactRightBox(document.body);
+      });
+      observer.observe(document.body, { childList: true, subtree: true });
+
+      fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/f66b4892-8c14-4fd9-920b-b446f4ed5db5/config")
+        .then((res) => res.json())
+        .then(({ webchat }) =>
+          VdkEdgeWebchat.mount({
+            ...webchat,
+            mode: "bubble",
+            baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+            botId: "f66b4892-8c14-4fd9-920b-b446f4ed5db5"
+          })
+        )
+        .then(function () {
+          setTimeout(function () {
+            styleCompactRightBox(document.body);
+          }, 300);
+        });
+    })();
+  </script>
+
 </body>
 </html>
