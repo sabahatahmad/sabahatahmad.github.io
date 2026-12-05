@@ -653,44 +653,61 @@ body {
 }
 
 /* =========================================
-   FOOTER
+   WHITE FLUFFY CAT CHAT BOT (RIGHT CORNER)
 ========================================= */
 
-footer {
-  background: #001326;
-  border-top: 2px solid #0a4275;
-  color: #cbd5e1;
-  text-align: center;
-  padding: 1.85rem 1.25rem;
-  font-size: 0.86rem;
+.sa-cat-widget {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: "Helvetica Neue", Arial, sans-serif;
 }
 
-footer strong {
-  color: #ffffff;
+.sa-cat-trigger-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
 }
 
-footer a {
-  color: #7dd3fc;
-  font-weight: 700;
-  text-decoration: none;
+.sa-cat-fab {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2.5px solid #0876b9;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.38);
+  cursor: pointer;
+  padding: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-footer a:hover {
-  text-decoration: underline;
+.sa-cat-widget:hover .sa-cat-fab,
+.sa-cat-fab:hover {
+  transform: scale(1.06);
+  border-color: #38bdf8;
+  box-shadow: 0 14px 28px rgba(8, 118, 185, 0.45);
 }
 
-@media (max-width: 420px) {
-  .wb-utility-inner {
-    padding: 0 8px;
-    gap: 4px;
-  }
-
-  .wb-utility-inner a {
-    font-size: 11px;
-    padding: 4px 6px;
-  }
-
-  .nav-container {
-    padding: 0 12px;
-  }
+.sa-cat-svg {
+  width: 52px;
+  height: 52px;
+  display: block;
 }
+
+.sa-cat-caption {
+  background: #ffffff;
+  color: #002244;
+  border: 1.5px solid #0876b9;
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 11px;
+  font-weight: 600;
+  
