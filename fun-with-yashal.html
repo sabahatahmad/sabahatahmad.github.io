@@ -3,72 +3,310 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fun With Yashal | 3D Animated Economics, Stories & Nursery Poems</title>
-  <meta name="description" content="Welcome to Fun With Yashal by Sabahat Ahmed — 3D animated stories, creative art, economics & finance lessons for kids, nursery poems, and family adventures." />
+  <title>Fun With Yashal | 3D Animated Economics, Stories &amp; Nursery Poems</title>
+  <meta name="description" content="Welcome to Fun With Yashal by Sabahat Ahmed — 3D animated stories, creative art, economics &amp; finance lessons for kids, nursery poems, and family adventures." />
   <meta name="keywords" content="Fun With Yashal, FWY, funwithyashal2, funwithyashal, 3D Animated Cartoons, Economics for Kids, Finance Cartoons, Nursery Poems, Sabahat Ahmed" />
-  <link rel="stylesheet" href="style.css?v=14" />
+  <link rel="stylesheet" href="style.css" />
   <style>
+    .wb-top-nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-left: auto;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    .wb-top-nav-links a {
+      color: #06315b;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .wb-top-nav-links a:hover,
+    .wb-top-nav-links a.active {
+      color: #0876b9;
+      border-bottom-color: #0876b9;
+    }
+
+    @media (max-width: 850px) {
+      .wb-top-nav-links {
+        display: none;
+      }
+    }
+
     .social-links-row {
       display: flex;
       flex-direction: column;
-      gap: 0.7rem;
-      margin-top: 1.2rem;
-      padding-top: 1rem;
-      border-top: 1px solid #e2e8f0;
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+      padding-top: 1.05rem;
+      border-top: 1px solid #dbe4ee;
     }
+
     .social-item {
       display: inline-flex;
       align-items: center;
-      gap: 0.65rem;
+      gap: 0.7rem;
       text-decoration: none;
-      color: #374151;
-      font-size: 0.9rem;
-      transition: color 0.2s, transform 0.15s;
+      color: #1e293b;
+      font-size: 0.92rem;
+      transition: color 0.2s ease, transform 0.15s ease;
       width: fit-content;
     }
+
     .social-item:hover {
-      color: #2563eb;
+      color: #0876b9;
       transform: translateX(3px);
     }
+
     .social-icon {
-      width: 28px;
-      height: 28px;
+      width: 30px;
+      height: 30px;
       border-radius: 8px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
+
     .icon-yt { background: #fee2e2; color: #dc2626; }
     .icon-ig { background: #fce7f3; color: #db2777; }
-    .icon-fb { background: #dbeafe; color: #2563eb; }
+    .icon-fb { background: #dbeafe; color: #0876b9; }
+
     .social-text strong {
-      color: #1e293b;
+      color: #06315b;
       font-weight: 700;
     }
+
     .social-text span {
-      color: #64748b;
-      font-size: 0.84rem;
+      color: #475569;
+      font-size: 0.85rem;
+    }
+
+    /* Future Media Sections (Playable YouTube & Picture Gallery) */
+    .fwy-media-section {
+      margin-top: 2.25rem;
+    }
+
+    .fwy-section-heading {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #06315b;
+      margin-bottom: 0.35rem;
+    }
+
+    .fwy-section-sub {
+      color: #475569;
+      font-size: 0.92rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .video-embed-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.35rem;
+      margin-bottom: 2rem;
+    }
+
+    .video-card {
+      background: #ffffff;
+      border: 1px solid #d5e6fb;
+      border-top: 4px solid #06315b;
+      border-radius: 16px;
+      padding: 1.25rem;
+      box-shadow: 0 10px 26px rgba(0, 34, 68, 0.05);
+    }
+
+    .video-frame-slot {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      background: #0f2942;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-frame-slot iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-placeholder-note {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1rem;
+      color: #e2e8f0;
+      font-size: 0.82rem;
+    }
+
+    .video-card h4 {
+      font-size: 1rem;
+      color: #06315b;
+      margin-bottom: 0.35rem;
+    }
+
+    .video-card p {
+      font-size: 0.88rem;
+      color: #475569;
+      margin: 0;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .gallery-card {
+      background: #ffffff;
+      border: 1px solid #d5e6fb;
+      border-radius: 14px;
+      padding: 0.9rem;
+      box-shadow: 0 8px 20px rgba(0, 34, 68, 0.05);
+    }
+
+    .gallery-photo-box {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #eef6ff;
+      border: 1px dashed #93c5fd;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0.75rem;
+      color: #06315b;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 0.65rem;
+      overflow: hidden;
+    }
+
+    .gallery-photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .gallery-caption {
+      font-size: 0.85rem;
+      color: #475569;
     }
   </style>
 </head>
 <body>
 
-  <!-- Plain-Text Top Navigation (Locked-In Design) -->
-  <header>
+  <!-- PROFESSIONAL WEBSITE NAVIGATION -->
+  <header class="site-header">
+
     <div class="nav-container">
-      <nav>
+
+      <!-- Website Brand -->
+      <a href="index.html" class="site-brand" aria-label="Sabahat Ahmed Home">
+        SA
+      </a>
+
+      <!-- Top Bar Navigation Options (World Bank Font Style) -->
+      <div class="wb-top-nav-links" aria-label="Top navigation links">
         <a href="index.html">Home</a>
-        <a href="fun-with-yashal.html" class="active">Fun With Yashal (FWY) </a>
+        <a href="fun-with-yashal.html" class="active">Fun With Yashal</a>
         <a href="publications.html">Economics &amp; Publications</a>
         <a href="news.html">Daily Economic Briefs</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+
+      <!-- Main Navigation (Used by Mobile 3-Line Menu) -->
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="fun-with-yashal.html" class="active">Fun With Yashal</a>
+        <a href="publications.html">Economics &amp; Publications</a>
+        <a href="news.html">Daily Economic Briefs</a>
+        <a href="contact.html">Contact Us</a>
       </nav>
+
+      <!-- Search and Hamburger Menu -->
+      <div class="nav-tools">
+
+        <!-- Search Icon -->
+        <button
+          class="nav-icon search-toggle"
+          id="searchToggle"
+          aria-label="Open search"
+          aria-expanded="false"
+          type="button">
+
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="7.2"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+
+        </button>
+
+        <!-- Three-Line Menu -->
+        <button
+          class="nav-icon menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          type="button">
+
+          <span></span>
+          <span></span>
+          <span></span>
+
+        </button>
+
+      </div>
+
     </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-panel" id="searchPanel" hidden>
+
+      <form action="search.html" method="get">
+
+        <input
+          type="search"
+          name="q"
+          placeholder="Search economics, publications, news..."
+          aria-label="Search website"
+          required
+        />
+
+        <button type="submit">Search</button>
+
+      </form>
+
+    </div>
+
   </header>
 
   <!-- Left-Aligned Brand Header -->
   <section class="hero-header">
-    <h1>Fun With Yashal </h1>
+    <h1>Fun With Yashal</h1>
     <div class="hero-sub-stack">
       <span class="sub-line-1">3D Animated Stories &amp; Creative Art</span>
       <span class="sub-line-2">Economics, Finance, Education &amp; Family Adventures</span>
@@ -83,9 +321,9 @@
       <span class="pill-tag gold">Digital Creation Studio • @funwithyashal2</span>
       <h3>About Fun With Yashal</h3>
       <p>Welcome to <strong>Fun With Yashal</strong>! Enjoy fun animated stories and creative art about economics, finance, education, nursery poems, and playful family adventures created by <strong>Sabahat Ahmed</strong>.</p>
-      
+
       <div class="social-links-row">
-        <!-- YouTube Link -->
+        <!-- YouTube Link (Kept Unchanged) -->
         <a href="https://m.youtube.com/@funwithyashal2" target="_blank" rel="noopener" class="social-item">
           <span class="social-icon icon-yt" aria-hidden="true">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
@@ -95,67 +333,8 @@
           </div>
         </a>
 
-        <!-- Instagram Link -->
+        <!-- Instagram Link (Kept Unchanged) -->
         <a href="https://instagram.com/funwithyashal" target="_blank" rel="noopener" class="social-item">
           <span class="social-icon icon-ig" aria-hidden="true">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          </span>
-          <div class="social-text">
-            <strong>Instagram (@funwithyashal)</strong> — <span>Explore daily animated reels, character art &amp; creative clips</span>
-          </div>
-        </a>
-
-        <!-- Facebook Link -->
-        <a href="https://facebook.com/funwithyashal" target="_blank" rel="noopener" class="social-item">
-          <span class="social-icon icon-fb" aria-hidden="true">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
-          </span>
-          <div class="social-text">
-            <strong>Facebook (/funwithyashal)</strong> — <span>Follow family adventures, educational posts &amp; community updates</span>
-          </div>
-        </a>
-      </div>
-    </article>
-
-    <!-- Episode Directory & Categories With Direct Channel Links -->
-    <div class="boxes-grid">
-      <!-- Category 1: Economics & Finance Cartoons -->
-      <article class="segment-box">
-        <div>
-          <span class="pill-tag">Economics &amp; Finance</span>
-          <h3>Smart Money &amp; Economics Adventures</h3>
-          <p>3D animated episodes teaching children everyday economic concepts—including saving vs. spending, needs vs. wants, and the value of thoughtful choices.</p>
-        </div>
-        <a href="https://m.youtube.com/@funwithyashal2" target="_blank" rel="noopener" class="clean-link">Watch Videos on YouTube (@funwithyashal2) →</a>
-      </article>
-
-      <!-- Category 2: Educational & Moral Stories -->
-      <article class="segment-box">
-        <div>
-          <span class="pill-tag gold">Stories &amp; Adventures</span>
-          <h3>Playful Family &amp; Moral Stories</h3>
-          <p>Heartwarming 3D animated stories designed to spark curiosity, kindness, problem-solving, and creative thinking for young learners and families.</p>
-        </div>
-        <a href="https://m.youtube.com/@funwithyashal2" target="_blank" rel="noopener" class="clean-link">Explore Full Channel on YouTube →</a>
-      </article>
-
-      <!-- Category 3: Nursery Poems & Shorts -->
-      <article class="segment-box">
-        <div>
-          <span class="pill-tag">Nursery Poems &amp; Shorts</span>
-          <h3>Animated Nursery Rhymes &amp; Poems</h3>
-          <p>Colorful, rhythmic 3D animated nursery poems and bite-sized YouTube Shorts crafted for early childhood learning and joyful screen time.</p>
-        </div>
-        <a href="https://m.youtube.com/@funwithyashal2" target="_blank" rel="noopener" class="clean-link">Watch Shorts &amp; Poems on YouTube →</a>
-      </article>
-    </div>
-
-  </main>
-
-  <!-- Light Sky Footer (Locked-In Design) -->
-  <footer>
-    <p>© 2026 <strong>Sabahat Ahmed</strong> • Eco-FinTech &amp; Digital Creator | <a href="index.html">Back to Home</a></p>
-  </footer>
-
-</body>
-</html>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x
+                                                                                                                                                                  
