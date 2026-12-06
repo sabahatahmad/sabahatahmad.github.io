@@ -714,4 +714,17 @@ footer a:hover {
   .nav-container {
     padding: 0 12px;
   }
+}@media (orientation: portrait) {
+  #bp-right-chat-slot,
+  #bp-right-chat-slot > div,
+  #bp-right-chat-slot iframe {
+    width: 280px !important;
+    max-width: 82vw !important;
+    height: 340px !important;
+    max-height: 52vh !important;
+    right: 12px !important;
+    left: auto !important;
+    bottom: 72px !important;
+    top: auto !important;
+  }
 }
