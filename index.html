@@ -467,36 +467,11 @@
     });
   </script>
 
-  <!-- BOTPRESS WEBCHAT EMBED (COMPACT RIGHT-SIDE + SOFT GREY SMALL FONT) -->
+  <!-- BOTPRESS WEBCHAT EMBED (RIGHT-SIDE SLOT) -->
+  <div id="bp-right-chat-slot" style="position: fixed; right: 12px; bottom: 72px; z-index: 9999;"></div>
   <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
   <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
   <script>
-    const customChatCSS = `
-      /* Compact right-side chat window even on mobile */
-      .bpWebchat, [class*="webchat"], [class*="container"], [class*="chat-window"] {
-        width: 295px !important;
-        max-width: 85vw !important;
-        height: 380px !important;
-        max-height: 60vh !important;
-        right: 14px !important;
-        left: auto !important;
-        bottom: 76px !important;
-        top: auto !important;
-        border-radius: 14px !important;
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35) !important;
-      }
-      /* Lovely soft grey small font inside messages & prompts */
-      body, p, span, div, button, input, textarea {
-        font-size: 12.5px !important;
-        color: #64748b !important;
-      }
-      h1, h2, h3 {
-        font-size: 14px !important;
-        color: #475569 !important;
-      }
-    `;
-    const customSheetUrl = "data:text/css;charset=utf-8," + encodeURIComponent(customChatCSS);
-
     fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/f66b4892-8c14-4fd9-920b-b446f4ed5db5/config")
       .then((res) => res.json())
       .then(({ webchat }) =>
@@ -505,8 +480,7 @@
           mode: "bubble",
           baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
           botId: "f66b4892-8c14-4fd9-920b-b446f4ed5db5",
-          stylesheet: customSheetUrl,
-          customStyles: customChatCSS
+          container: document.getElementById("bp-right-chat-slot")
         })
       );
   </script>
