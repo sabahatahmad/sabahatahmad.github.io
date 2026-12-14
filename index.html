@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="style.css" />
 
   <style>
-    /* Header Capital Name, Lifted White Card & Slightly Smaller Red Heading (Scoped to index.html) */
+    /* Header Capital Name, White Slide Name Heading & Red Accent Styling (Scoped to index.html) */
     body {
       background-color: #002244;
       font-family: "Helvetica Neue", Arial, sans-serif;
@@ -52,18 +52,28 @@
       border: 1px solid #cbd5e1;
       border-top: 4px solid #b91c1c;
       border-radius: 6px;
-      padding: 24px 24px 26px;
+      padding: 26px 24px 28px;
       color: #111827;
       box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+    }
+
+    .editorial-name-heading {
+      font-size: clamp(30px, 5.2vw, 46px);
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      text-transform: uppercase;
+      color: #091322;
+      margin: 0 0 10px;
     }
 
     .editorial-role-kicker {
       font-size: 13.5px;
       font-weight: 700;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: #4b5563;
-      margin: 0 0 10px;
+      margin: 0 0 12px;
       line-height: 1.4;
     }
 
@@ -220,10 +230,11 @@
   </header>
 
 
-  <!-- LIFTED WHITE CARD (STARTING WITH ECO-FINTECH & DIGITAL CREATOR) -->
+  <!-- WHITE SLIDE WITH LARGER SABAHAT AHMED. HEADING -->
   <section class="editorial-home-banner" aria-label="Editorial Overview">
     <div class="editorial-home-sheet">
-      <h1 class="editorial-role-kicker">Eco-FinTech &bull; Digital Creator</h1>
+      <h1 class="editorial-name-heading">SABAHAT AHMED.</h1>
+      <p class="editorial-role-kicker">Eco-FinTech &bull; Digital Creator</p>
       <p class="editorial-display-title">
         <span class="red-accent">Policy, Markets &amp; Storytelling.</span>
       </p>
