@@ -100,14 +100,14 @@
       margin-bottom: 0;
     }
 
-    /* Quick Links Section Matching Attached Reference Style */
+    /* Quick Links Section: Soft, Small Items with Icons */
     .prof-quick-links-heading {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: #6b7280;
-      margin: 0 0 14px;
+      color: #64748b;
+      margin: 0 0 12px;
     }
 
     .prof-quick-links-list {
@@ -116,36 +116,55 @@
       margin: 0;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
     }
 
     .prof-quick-links-list a {
-      display: inline-block;
-      font-size: 17px;
-      font-weight: 800;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      color: #0f172a;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #475569;
       text-decoration: none;
-      line-height: 1.3;
+      line-height: 1.45;
+      transition: color 0.2s ease;
+    }
+
+    .prof-quick-links-list a svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      color: #64748b;
     }
 
     .prof-quick-links-list a:hover {
       color: #b91c1c;
     }
 
+    .prof-quick-links-list a:hover svg {
+      color: #b91c1c;
+    }
+
     .prof-quick-links-list a.cv-link-item {
       margin-top: 6px;
-      background: #b91c1c;
-      color: #ffffff;
-      padding: 10px 16px;
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+      padding: 7px 13px;
       border-radius: 4px;
       width: fit-content;
-      font-size: 14px;
+      font-size: 13px;
+      font-weight: 600;
     }
 
     .prof-quick-links-list a.cv-link-item:hover {
-      background: #091322;
+      background: #b91c1c;
+      border-color: #b91c1c;
+      color: #ffffff;
+    }
+
+    .prof-quick-links-list a.cv-link-item:hover svg {
       color: #ffffff;
     }
 
@@ -343,11 +362,36 @@
     <section class="prof-box" aria-label="Quick Links">
       <h2 class="prof-quick-links-heading">Quick Links</h2>
       <ul class="prof-quick-links-list">
-        <li><a href="https://orcid.org/0009-0001-3674-308X" target="_blank" rel="noopener noreferrer">ORCID (0009-0001-3674-308X)</a></li>
-        <li><a href="https://www.scopus.com/authid/detail.uri?authorId=59523572100" target="_blank" rel="noopener noreferrer">Scopus ID (59523572100)</a></li>
-        <li><a href="https://scholar.google.com/citations?user=rKlg5BIAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
-        <li><a href="https://www.linkedin.com/in/sabahatahmed/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a href="Academic_CV_Sabahat_Ahmed.pdf" download class="cv-link-item">Download Full CV (PDF)</a></li>
+        <li>
+          <a href="https://orcid.org/0009-0001-3674-308X" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M10 8v8"></path><circle cx="10" cy="6" r="1" fill="currentColor" stroke="none"></circle><path d="M13 8h2a3 3 0 0 1 0 6h-2V8z"></path></svg>
+            <span>ORCID (0009-0001-3674-308X)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.scopus.com/authid/detail.uri?authorId=59523572100" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+            <span>Scopus ID (59523572100)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=rKlg5BIAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"></path><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"></path></svg>
+            <span>Google Scholar</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/sabahatahmed/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M8 11v5"></path><path d="M8 8v.01"></path><path d="M12 16v-5a2 2 0 0 1 4 0v5"></path></svg>
+            <span>LinkedIn</span>
+          </a>
+        </li>
+        <li>
+          <a href="Academic_CV_Sabahat_Ahmed.pdf" download class="cv-link-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg>
+            <span>Download Full CV (PDF)</span>
+          </a>
+        </li>
       </ul>
     </section>
 
@@ -488,53 +532,4 @@
       );
     });
 
-    searchToggle.addEventListener("click", function () {
-      const isOpen = searchPanel.hidden;
-      searchPanel.hidden = !isOpen;
-      searchToggle.setAttribute("aria-expanded", isOpen);
-      if (isOpen) {
-        searchPanel.querySelector("input").focus();
-      }
-    });
-
-    mainNav.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        closeMenu();
-      });
-    });
-
-    document.addEventListener("click", function (event) {
-      if (!menuWrap.contains(event.target)) {
-        closeMenu();
-      }
-    });
-
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") {
-        searchPanel.hidden = true;
-        searchToggle.setAttribute("aria-expanded", "false");
-        closeMenu();
-      }
-    });
-  </script>
-
-  <!-- BOTPRESS WEBCHAT EMBED (RIGHT-SIDE SLOT) -->
-  <div id="bp-right-chat-slot" style="position: fixed; right: 12px; bottom: 72px; z-index: 9999;"></div>
-  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
-  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
-  <script>
-    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/f66b4892-8c14-4fd9-920b-b446f4ed5db5/config")
-      .then((res) => res.json())
-      .then(({ webchat }) =>
-        VdkEdgeWebchat.mount({
-          ...webchat,
-          mode: "bubble",
-          baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
-          botId: "f66b4892-8c14-4fd9-920b-b446f4ed5db5",
-          container: document.getElementById("bp-right-chat-slot")
-        })
-      );
-  </script>
-
-</body>
-</html>
+    searchToggle.addEven
