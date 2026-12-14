@@ -36,7 +36,7 @@
 
     .editorial-home-banner {
       max-width: 1120px;
-      margin: 28px auto 12px;
+      margin: 18px auto 14px;
       padding: 0 20px;
     }
 
@@ -50,23 +50,23 @@
       box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
     }
 
-    .editorial-kicker {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #4b5563;
-      margin: 0 0 10px;
-    }
-
-    .editorial-display-title {
-      font-size: clamp(28px, 4.6vw, 44px);
+    .editorial-role-line {
+      font-size: clamp(32px, 5vw, 48px);
       line-height: 1.08;
       font-weight: 800;
       letter-spacing: -0.025em;
       text-transform: uppercase;
       color: #0f172a;
-      margin: 0 0 14px;
+      margin: 0 0 8px;
+    }
+
+    .editorial-display-title {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      text-transform: uppercase;
+      margin: 0 0 16px;
     }
 
     .editorial-display-title .red-accent {
@@ -75,9 +75,13 @@
 
     .editorial-lead-copy {
       font-size: 17px;
-      line-height: 1.7;
-      color: #1f2937;
+      line-height: 1.65;
+      color: #374151;
       margin: 0;
+    }
+
+    .tablet-section {
+      margin-top: 12px;
     }
 
     .tablet-screen h2,
@@ -209,28 +213,13 @@
   </header>
 
 
-  <!-- COMPACT ROLE HEADER (NO REPETITIVE SABAHAT AHMED HEADING) -->
-  <section class="hero-header">
-
-    <div class="hero-sub-stack">
-
-      <span class="sub-line-1">Eco-FinTech</span>
-
-      <span class="sub-line-2">Digital Creator</span>
-
-    </div>
-
-  </section>
-
-
-  <!-- EDITORIAL STATEMENT SHEET (MATCHING ACADEMIC PROFILE HEADING STYLE) -->
+  <!-- EDITORIAL STATEMENT SHEET (STARTING WITH ECO-FINTECH & DIGITAL CREATOR) -->
   <section class="editorial-home-banner" aria-label="Editorial Overview">
     <div class="editorial-home-sheet">
-      <p class="editorial-kicker">Eco-FinTech &amp; Digital Creator</p>
-      <h1 class="editorial-display-title">
-        Sabahat Ahmed.<br />
+      <h1 class="editorial-role-line">Eco-FinTech &amp; Digital Creator.</h1>
+      <p class="editorial-display-title">
         <span class="red-accent">Policy, Markets &amp; Storytelling.</span>
-      </h1>
+      </p>
       <p class="editorial-lead-copy">
         Exploring how fiscal policy, green finance, labor market shifts, human capital, and 3D educational media
         shape long-term economic resilience.
@@ -463,148 +452,3 @@
             <p>
               Institutional lenders are increasingly tying
               sovereign and corporate financing terms to measurable
-              sustainability benchmarks, reshaping medium-term
-              capital flows.
-            </p>
-
-          </div>
-
-          <a href="news.html" class="clean-link">
-            Read Full Commentary →
-          </a>
-
-        </article>
-
-
-        <!-- ECONOMIC UPDATE 2 -->
-        <article class="segment-box">
-
-          <div>
-
-            <span class="update-date">
-              December 4, 2026 • Labor &amp; Productivity
-            </span>
-
-            <h3>
-              Skill Adaptation in AI-Augmented Service Sectors
-            </h3>
-
-            <p>
-              Recent employment indicators suggest resilient
-              demand for analytical and digital-literacy roles,
-              underscoring the premium on continuous human
-              capital investment.
-            </p>
-
-          </div>
-
-          <a href="news.html" class="clean-link">
-            Read Full Commentary →
-          </a>
-
-        </article>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- WEBSITE FOOTER -->
-  <footer>
-
-    <p>
-      © 2026 <strong>Sabahat Ahmed</strong>
-      • Eco-FinTech &amp; Digital Creator
-      |
-      <a href="fun-with-yashal.html">
-        Fun With Yashal (FWY)
-      </a>
-    </p>
-
-  </footer>
-
-
-  <!-- NAVIGATION AND SEARCH JAVASCRIPT -->
-  <script>
-    const menuWrap = document.getElementById("menuWrap");
-    const menuToggle = document.getElementById("menuToggle");
-    const mainNav = document.getElementById("mainNav");
-    const searchToggle = document.getElementById("searchToggle");
-    const searchPanel = document.getElementById("searchPanel");
-
-    function closeMenu() {
-      mainNav.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Open navigation menu");
-    }
-
-    menuWrap.addEventListener("mouseenter", function () {
-      menuToggle.setAttribute("aria-expanded", "true");
-    });
-
-    menuWrap.addEventListener("mouseleave", function () {
-      closeMenu();
-    });
-
-    menuToggle.addEventListener("click", function (event) {
-      event.stopPropagation();
-      const isOpen = mainNav.classList.toggle("open");
-      menuToggle.setAttribute("aria-expanded", isOpen);
-      menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation menu" : "Open navigation menu"
-      );
-    });
-
-    searchToggle.addEventListener("click", function () {
-      const isOpen = searchPanel.hidden;
-      searchPanel.hidden = !isOpen;
-      searchToggle.setAttribute("aria-expanded", isOpen);
-      if (isOpen) {
-        searchPanel.querySelector("input").focus();
-      }
-    });
-
-    mainNav.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        closeMenu();
-      });
-    });
-
-    document.addEventListener("click", function (event) {
-      if (!menuWrap.contains(event.target)) {
-        closeMenu();
-      }
-    });
-
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") {
-        searchPanel.hidden = true;
-        searchToggle.setAttribute("aria-expanded", "false");
-        closeMenu();
-      }
-    });
-  </script>
-
-  <!-- BOTPRESS WEBCHAT EMBED (RIGHT-SIDE SLOT) -->
-  <div id="bp-right-chat-slot" style="position: fixed; right: 12px; bottom: 72px; z-index: 9999;"></div>
-  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
-  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
-  <script>
-    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/f66b4892-8c14-4fd9-920b-b446f4ed5db5/config")
-      .then((res) => res.json())
-      .then(({ webchat }) =>
-        VdkEdgeWebchat.mount({
-          ...webchat,
-          mode: "bubble",
-          baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
-          botId: "f66b4892-8c14-4fd9-920b-b446f4ed5db5",
-          container: document.getElementById("bp-right-chat-slot")
-        })
-      );
-  </script>
-
-</body>
-</html>
